@@ -1,0 +1,11 @@
+# Core libraries
+
+# openai==1.35.13
+qdrant-client==1.9.2
+# streamlit==1.36.0
+# pypdf==4.2.0
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.4
+uuid==1.30
