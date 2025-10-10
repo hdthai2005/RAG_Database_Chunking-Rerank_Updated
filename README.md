@@ -25,7 +25,7 @@ A demonstration video showcasing the complete system workflow and the Streamlit 
 
 🔗 **[Watch the Demo Here](https://youtu.be/vTT23Kk2YxQ)**
 
-*(Replace the above placeholder with your actual YouTube video URL.)*
+
 
 ---
 
