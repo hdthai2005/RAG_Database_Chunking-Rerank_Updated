@@ -29,6 +29,15 @@ A demonstration video showcasing the complete system workflow and the Streamlit 
 
 ---
 
+## Chunking and reranking comparation and selectivity
+<img width="1433" height="788" alt="image" src="https://github.com/user-attachments/assets/bbdc79f5-8614-4d8c-9ee3-ac5ca6402c8c" />
+
+<img width="1200" height="380" alt="image" src="https://github.com/user-attachments/assets/6a719c7d-bb85-430f-b744-4dfc8af87de1" />
+
+I select the most appropriate chunking algorithm (by calculating the point in grade 100) and then add the reranker - continue too compare before & after reranking
+
+---
+
 ## System Architecture
 
 User Query (via Streamlit UI)
