@@ -23,7 +23,7 @@ This design emphasizes transparency, controlled experimentation, and user access
 
 A demonstration video showcasing the complete system workflow and the Streamlit interface is available on YouTube:
 
-🔗 **[Watch the Demo Here](https://youtu.be/IAUxvj9RYac)**
+🔗 **[Watch the Demo Here](https://youtu.be/vTT23Kk2YxQ)**
 
 *(Replace the above placeholder with your actual YouTube video URL.)*
 
