@@ -1,4 +1,3 @@
-```md
 # RAG_Database_Chunking-Rerank_Updated
 
 This repository presents a manually constructed Retrieval-Augmented Generation (RAG) framework integrating document chunking, selective retrieval, vector database management, and reranking mechanisms. Approximately 90% of the system is implemented by hand to ensure interpretability, control, and replicability across all stages of the pipeline.
@@ -21,8 +20,6 @@ This design emphasizes transparency, controlled experimentation, and adaptabilit
 
 ## System Architecture
 
-```
-
 User Query
 ↓
 Document Retrieval (Qdrant)
@@ -35,7 +32,8 @@ LLM (OpenAI API)
 ↓
 Answer Generation
 
-```
+yaml
+Copy code
 
 - The **retriever** fetches top-K relevant document chunks.  
 - The **reranker** reorders retrieved items based on contextual relevance.  
@@ -95,21 +93,19 @@ Answer Generation
 
 If you use or adapt this project in academic work, please cite as:
 
-```
-
 @software{RAG_Database_Chunking_Rerank_2025,
-author       = {Thai, H.D.},
-title        = {RAG_Database_Chunking-Rerank_Updated},
-year         = {2025},
-url          = {[https://github.com/hdthai2005/RAG_Database_Chunking-Rerank_Updated}](https://github.com/hdthai2005/RAG_Database_Chunking-Rerank_Updated}),
-note         = {Retrieval-Augmented Generation system with handcrafted chunking and reranking.}
+author = {Thai, H.D.},
+title = {RAG_Database_Chunking-Rerank_Updated},
+year = {2025},
+url = {https://github.com/hdthai2005/RAG_Database_Chunking-Rerank_Updated},
+note = {Retrieval-Augmented Generation system with handcrafted chunking and reranking.}
 }
 
-```
+yaml
+Copy code
 
 ---
 
 ## License
 
 This project is released under the **MIT License** unless otherwise specified.
-```
