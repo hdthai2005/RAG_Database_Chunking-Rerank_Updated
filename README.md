@@ -19,6 +19,16 @@ This design emphasizes transparency, controlled experimentation, and user access
 
 ---
 
+## Demo
+
+A demonstration video showcasing the complete system workflow and the Streamlit interface is available on YouTube:
+
+🔗 **[Watch the Demo Here](https://youtu.be/IAUxvj9RYac)**
+
+*(Replace the above placeholder with your actual YouTube video URL.)*
+
+---
+
 ## System Architecture
 
 User Query (via Streamlit UI)
@@ -84,16 +94,6 @@ Copy code
 - Configurable chunking, retrieval, and reranking parameters.  
 - Reproducible experiments supporting both qualitative and quantitative evaluation.  
 - Full interpretability through handcrafted implementations.
-
----
-
-## Demo
-
-A demonstration video showing the full system workflow and the Streamlit interface is available on YouTube:
-
-🔗 **[Watch the Demo Here](https://youtu.be/IAUxvj9RYac)**
-
-*(Replace the above placeholder with your actual YouTube video URL.)*
 
 ---
 
