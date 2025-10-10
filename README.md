@@ -1,6 +1,6 @@
 # RAG_Database_Chunking-Rerank_Updated
 
-This repository presents a manually constructed Retrieval-Augmented Generation (RAG) framework integrating document chunking, selective retrieval, vector database management, and reranking mechanisms. Approximately 90% of the system is implemented by hand to ensure interpretability, control, and replicability across all stages of the pipeline.
+This repository presents a manually constructed **Retrieval-Augmented Generation (RAG)** framework that integrates document chunking, selective retrieval, vector database management, reranking mechanisms, and an interactive user interface built with **Streamlit**. Approximately 90% of the system is implemented manually to ensure interpretability, control, and reproducibility across all stages of the pipeline.
 
 ---
 
@@ -12,15 +12,16 @@ The system combines several core components:
 - **Qdrant Vector Database:** Manages embeddings and supports similarity-based retrieval.  
 - **OpenAI API Integration:** Provides embeddings and generative inference.  
 - **Chunking, Comparison, and Selectivity:** Implements multiple chunking strategies with comparative evaluation to identify optimal segmentation schemes.  
-- **Reranking Framework:** Allows performance comparison between ranked and unranked retrieval results.
+- **Reranking Framework:** Enables comparative evaluation between ranked and unranked retrieval pipelines.  
+- **Streamlit UI:** Provides an interactive web interface for testing, visualization, and comparative analysis of system outputs.
 
-This design emphasizes transparency, controlled experimentation, and adaptability to diverse data sources.
+This design emphasizes transparency, controlled experimentation, and user accessibility through an integrated front-end.
 
 ---
 
 ## System Architecture
 
-User Query
+User Query (via Streamlit UI)
 ↓
 Document Retrieval (Qdrant)
 ↓
@@ -31,74 +32,91 @@ Prompt Construction
 LLM (OpenAI API)
 ↓
 Answer Generation
+↓
+Visualization / Output (Streamlit)
 
 yaml
 Copy code
 
-- The **retriever** fetches top-K relevant document chunks.  
-- The **reranker** reorders retrieved items based on contextual relevance.  
-- The **prompt builder** selects the most informative context for the LLM.  
-- The **generator** produces final responses conditioned on retrieved context.
+- The **retriever** fetches relevant document chunks from the vector database.  
+- The **reranker** optionally reorders retrieved items for contextual precision.  
+- The **prompt builder** composes a contextually rich input for the LLM.  
+- The **generator** produces the final response.  
+- The **Streamlit interface** allows users to input queries, view retrieved results, compare reranker performance, and visualize evaluation outcomes.
 
 ---
 
 ## Main Components
 
 - **Chunking Module:**  
-  Implements static and adaptive text chunking with size, overlap, and selection parameters. Comparative logic evaluates effectiveness across datasets.
+  Implements both fixed and adaptive chunking with variable size and overlap, accompanied by a selection mechanism for optimal segmentation.
 
 - **Vector Store (Qdrant):**  
-  Stores document embeddings and enables efficient nearest-neighbor searches with metadata filtering.
+  Stores and indexes embeddings for semantic search and retrieval, supporting metadata-based filtering.
 
 - **Reranker Module:**  
-  Scores retrieved chunks and reorders them according to contextual alignment with the query. The system supports toggling reranker use for empirical evaluation.
+  Scores and reorders retrieved items to enhance context relevance. Can be toggled to compare ranked vs. baseline retrieval.
 
-- **Generation Module:**  
-  Constructs the final prompt from ranked (or unranked) results and invokes OpenAI’s LLM for answer synthesis.
+- **Generation Module (OpenAI API):**  
+  Assembles the final prompt and generates a context-informed response using an LLM.
 
-- **Evaluation & Comparison Tools:**  
-  Measure the effect of different configurations—such as chunking strategy, top-K retrieval count, or reranker usage—on response quality and consistency.
+- **Streamlit Interface:**  
+  Enables direct interaction with the RAG pipeline, providing visualization of chunking, retrieval scores, reranked results, and generated responses.
+
+- **Evaluation Utilities:**  
+  Facilitate side-by-side comparison of configurations and quantitative analysis of retrieval and generation quality.
 
 ---
 
 ## Research Objectives
 
-1. Analyze the influence of chunking strategies on retrieval accuracy and context quality.  
-2. Compare retrieval performance with and without reranking.  
-3. Examine trade-offs between computational efficiency and generative coherence.  
-4. Develop a reproducible, extensible RAG framework suitable for academic or applied research.  
+1. Evaluate the impact of chunking strategies on retrieval and generative performance.  
+2. Quantify differences between reranked and non-reranked outputs.  
+3. Explore trade-offs between accuracy, latency, and model complexity.  
+4. Provide a reproducible platform combining backend experimentation with a user-friendly interface.
 
 ---
 
 ## Key Characteristics
 
-- Modular, interpretable architecture.  
-- Reproducible experimental setup.  
-- Handcrafted implementations emphasizing clarity over abstraction.  
-- Designed for benchmarking retrieval and generation performance under different parameterizations.
+- Transparent, modular RAG pipeline.  
+- Integration of Streamlit UI for visualization and interaction.  
+- Configurable chunking, retrieval, and reranking parameters.  
+- Reproducible experiments supporting both qualitative and quantitative evaluation.  
+- Full interpretability through handcrafted implementations.
+
+---
+
+## Demo
+
+A demonstration video showing the full system workflow and the Streamlit interface is available on YouTube:
+
+🔗 **[Watch the Demo Here](https://youtu.be/IAUxvj9RYac)**
+
+*(Replace the above placeholder with your actual YouTube video URL.)*
 
 ---
 
 ## Future Extensions
 
-- Integration of neural rerankers (e.g., BERT or cross-encoders).  
-- Incorporation of additional embedding providers and local LLM backends.  
-- Development of visual dashboards for performance analysis.  
-- Implementation of adaptive, semantic-aware chunking strategies.  
-- Expansion toward domain-specific retrieval tasks (e.g., finance, legal, or technical corpora).
+- Integration of neural rerankers (e.g., BERT, cross-encoders).  
+- Support for additional embedding and LLM providers.  
+- Enhanced visualization dashboards within Streamlit.  
+- Advanced semantic chunking using adaptive segmentation.  
+- Domain-specific evaluation and benchmarking modules.
 
 ---
 
 ## Citation
 
-If you use or adapt this project in academic work, please cite as:
+If you use or reference this work in academic or applied research, please cite as:
 
 @software{RAG_Database_Chunking_Rerank_2025,
 author = {Thai, H.D.},
 title = {RAG_Database_Chunking-Rerank_Updated},
 year = {2025},
 url = {https://github.com/hdthai2005/RAG_Database_Chunking-Rerank_Updated},
-note = {Retrieval-Augmented Generation system with handcrafted chunking and reranking.}
+note = {Retrieval-Augmented Generation system with handcrafted chunking, reranking, and Streamlit UI.}
 }
 
 yaml
@@ -108,4 +126,4 @@ Copy code
 
 ## License
 
-This project is released under the **MIT License** unless otherwise specified.
+This project is released under the **MIT License**, unless otherwise specified.
